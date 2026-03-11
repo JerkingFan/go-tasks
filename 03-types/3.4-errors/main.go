@@ -24,7 +24,7 @@ func createUser(name string) (string, error) {
 
 	if name == "" {
 
-		return "VVP", errors.New("name is empty")
+		return "", errors.New("name is empty")
 
 	}
 	return name, nil

@@ -8,7 +8,7 @@ import (
 func validateName(name string) error {
 
 	if name == "" {
-		return errors.New("Братан ты долбоеб пустое имя ставить?")
+		return errors.New("empty name")
 	}
 	return nil
 }
@@ -16,7 +16,7 @@ func validateName(name string) error {
 func validateAge(age int) error {
 
 	if age < 0 {
-		return errors.New("Ай сын ша машалла красавец меньше нуля возраст ставить")
+		return errors.New("zero age")
 	}
 
 	return nil
