@@ -50,8 +50,8 @@ func main() {
 	fmt.Println(count1())
 	fmt.Println(count1())
 
-	fmt.Println("52")
-	count52 := makeCounter(52)
+	fmt.Println("100")
+	count52 := makeCounter(100)
 	fmt.Println(count52())
 	fmt.Println(count52())
 	fmt.Println(count52())

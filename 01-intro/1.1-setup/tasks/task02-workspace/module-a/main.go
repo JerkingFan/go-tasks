@@ -35,5 +35,5 @@ func main() {
 	// TODO: вызови функцию SayHello из пакета module-b
 	// Пример: fmt.Println(moduleb.SayHello())
 
-	fmt.Println(moduleb.SayHello("SVO"))
+	fmt.Println(moduleb.SayHello())
 }

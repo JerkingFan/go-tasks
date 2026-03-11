@@ -77,7 +77,7 @@ func main() {
 	fmt.Println(IndexOf(ints, 3))
 
 	intPair := Pair[int, int]{Key: 52, Value: 42}
-	strPair := Pair[string, string]{Key: "Donbass", Value: "course"}
+	strPair := Pair[string, string]{Key: "Moscow", Value: "course"}
 
 	fmt.Println(intPair.Value)
 	fmt.Println(strPair.Value)
@@ -85,7 +85,7 @@ func main() {
 	m := map[string]int{
 		"BLACK apple": 5,
 		"Big banana":  3,
-		"Goida":       8,
+		"Blue apple":  8,
 	}
 
 	values := Values(m)

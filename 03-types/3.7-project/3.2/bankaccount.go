@@ -20,7 +20,7 @@ func (account *BankAccount) Deposit(amount int) {
 func (account *BankAccount) Withdraw(amount int) error {
 
 	if account.Balance-amount < 0 {
-		return errors.New("Ты долбоеб деньги иди зарабатывай")
+		return errors.New("balance insufficient")
 	}
 	account.Balance -= amount
 	return nil

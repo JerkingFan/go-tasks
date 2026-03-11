@@ -35,7 +35,7 @@ func statusName(intStatus int) string {
 
 	switch intStatus {
 	case 0:
-		return "Новий"
+		return "Новый"
 	case 1:
 		return "В работе"
 	case 2:

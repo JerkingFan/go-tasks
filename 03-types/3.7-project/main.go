@@ -15,8 +15,8 @@ func main() {
 	fmt.Printf("%+v\n", cfg.Port)
 	fmt.Printf("%+v\n", cfg.Debug)
 
-	point := Address{"Donbass", "Efremov"}
-	user := Employee{"Макан", point}
+	point := Address{"Minks", "Efremov"}
+	user := Employee{"Arthur", point}
 	fmt.Printf("%+v\n", user)
 
 	shipment := Shipment{

@@ -14,7 +14,7 @@ type InputError struct {
 func safeDivide(a, b int) (int, error) {
 
 	if b == 0 {
-		return 0, errors.New("Ты долбоёб на ноль делить?")
+		return 0, errors.New("Divided by zero")
 	}
 	return a / b, nil
 
@@ -42,7 +42,7 @@ func buyItem(count int) error {
 
 func readFileMock() error {
 
-	return errors.New("el problema readFileMock")
+	return errors.New("readFileMock")
 
 }
 
@@ -62,7 +62,7 @@ func (e InputError) Error() string {
 
 func validateEmail(email string) error {
 	if email == "" {
-		return InputError{Field: "email", Reason: "Бля братан ты даже почту указать не можешь?"}
+		return InputError{Field: "email", Reason: "email is empty"}
 	}
 	return nil
 }

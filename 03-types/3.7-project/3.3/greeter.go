@@ -11,7 +11,7 @@ type User struct {
 }
 
 func (u User) Greet() string {
-	return "Чикса я уже смешарик " + u.Name
+	return "Welcome, user " + u.Name
 }
 
 type Guest struct {
@@ -19,7 +19,7 @@ type Guest struct {
 }
 
 func (g Guest) Greet() string {
-	return "Я нахуй гость " + g.SessionID
+	return "Welcome, guest " + g.SessionID
 }
 
 func PrintGreeting(g Greeter) {

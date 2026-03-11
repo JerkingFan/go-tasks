@@ -12,8 +12,8 @@ package moduleb
 // В Go это означает, что функция доступна для использования из других пакетов.
 // Функции с маленькой буквы - только для использования внутри этого пакета.
 
-func SayHello(word string) string {
+func SayHello() string {
 
-	return word
+	return "Привет из module-b!"
 
 }
