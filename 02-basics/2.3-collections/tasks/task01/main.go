@@ -21,10 +21,11 @@ package main
 import "fmt"
 
 func main() {
-	var s []int // или s := make([]int, 0)
 
+	s := make([]int, 0, 20)
 	for i := 1; i <= 20; i++ {
 		s = append(s, i)
+
 		fmt.Printf("append(%d): len=%d, cap=%d\n", i, len(s), cap(s))
 	}
 }

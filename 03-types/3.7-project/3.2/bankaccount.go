@@ -2,7 +2,7 @@ package main
 
 import (
 	"errors"
-	"strconv"
+	"fmt"
 )
 
 type BankAccount struct {
@@ -29,6 +29,6 @@ func (account *BankAccount) Withdraw(amount int) error {
 
 func (account *BankAccount) Info() string {
 
-	return account.Owner + strconv.Itoa(account.Balance)
+	return fmt.Sprintf("%s%d", account.Owner, account.Balance)
 
 }

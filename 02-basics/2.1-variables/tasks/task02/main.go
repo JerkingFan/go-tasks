@@ -27,25 +27,22 @@ const (
 	StatusCancelled
 )
 
+var statusNames = map[int]string{
+	StatusNew:       "Новый",
+	StatusInWork:    "В работе",
+	StatusDone:      "Выполнен",
+	StatusCancelled: "Отменен",
+}
+
 // TODO: напиши функцию statusName, которая принимает int
 // и возвращает строку с названием статуса.
 // Для неизвестных значений возвращай "Неизвестный статус".
 
-func statusName(intStatus int) string {
-
-	switch intStatus {
-	case 0:
-		return "Новый"
-	case 1:
-		return "В работе"
-	case 2:
-		return "Выполнен"
-	case 3:
-		return "Отменен"
-	default:
-		return "Незивестный статус"
+func statusName(code int) string {
+	if name, ok := statusNames[code]; ok {
+		return name
 	}
-
+	return "Неизвестный статус"
 }
 
 func main() {

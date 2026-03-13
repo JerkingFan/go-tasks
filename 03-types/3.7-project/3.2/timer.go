@@ -1,5 +1,10 @@
 package main
 
+const (
+	StatusRunning = "running"
+	StatusStopped = "stopped"
+)
+
 type Timer struct {
 	Seconds int
 
@@ -21,8 +26,8 @@ func (t *Timer) Stop() {
 func Status(t *Timer) string {
 
 	if t.Running == true {
-		return "running"
+		return StatusRunning
 	}
-	return "stopping"
+	return StatusStopped
 
 }
