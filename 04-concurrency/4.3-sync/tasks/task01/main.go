@@ -28,15 +28,40 @@ import (
 // TODO: напиши структуру SafeCounter
 // type SafeCounter struct { ... }
 
+type SafeCounter struct {
+	mu    sync.Mutex
+	value int
+}
+
 // TODO: напиши метод Increment()
+
+func (s *SafeCounter) Increment() {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.value++
+}
 
 // TODO: напиши метод Value() int
 
-func main() {
-	// TODO: создай SafeCounter и запусти 1000 горутин
-	// Каждая горутина вызывает counter.Increment()
-	// После завершения всех горутин выведи counter.Value()
+func (s *SafeCounter) Value() int {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.value
+}
 
-	_ = fmt.Println
-	_ = sync.Mutex{}
+func main() {
+	var wg sync.WaitGroup
+	counter := &SafeCounter{}
+
+	// Запускаем 1000 горутин
+	for i := 0; i < 1000; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			counter.Increment()
+		}()
+	}
+
+	wg.Wait()
+	fmt.Println("Итоговое значение:", counter.Value())
 }
